@@ -20,7 +20,7 @@ function App() {
     if(input === ''){
       alert('Invalid input... cannot be resolved');
       setInput('');
-    } else if((hasOp(input.at(-1)) || input.at(-1) === '.') && val === '.'){
+    } else if((hasOp(input.toString().at(-1)) || input.toString().at(-1) === '.') && val === '.'){
       alert('Invalid input... cannot be resolved');
       setInput('');
     } else {
